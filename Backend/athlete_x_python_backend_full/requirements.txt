@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+stripe==5.4.0
+psycopg2-binary==2.9.9
+redis
+python-socketio
+rq
+passlib[bcrypt]
+python-jose
+httpx
+base64
+PIL
+Numpy
